@@ -1,0 +1,6 @@
+[
+  { "id": "1", "value": "manufacturer", "label": "Manufacturer" },
+  { "id": "2", "value": "distributor", "label": "Distributor" },
+  { "id": "3", "value": "retailer", "label": "Retailer" },
+  { "id": "4", "value": "service_provider", "label": "Service Provider" }
+]
